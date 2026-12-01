@@ -1,6 +1,7 @@
 package iscteiul.ista.blackbattleship.userstories;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.Keys;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -37,8 +38,10 @@ public class UserStory6 extends BattleshipPage {
      * @param message o texto da mensagem
      */
     public void sendMessage(String message) {
-        WebElement box = wait.until(ExpectedConditions.elementToBeClickable(MESSAGE_BOX));
-        box.click();
+        WebElement box = wait.until(ExpectedConditions.presenceOfElementLocated(MESSAGE_BOX));
+        // Um anúncio pode ficar por cima da caixa do chat: em vez de clicar, dá-se o foco por JavaScript.
+        ((JavascriptExecutor) driver).executeScript("arguments[0].scrollIntoView({block: 'center'}); arguments[0].focus();", box);
+        pause(500);
         box.sendKeys(message);
         pause(500);
         box.sendKeys(Keys.ENTER);
