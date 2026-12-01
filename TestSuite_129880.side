@@ -1,0 +1,490 @@
+{
+  "id": "f3c4581b-f6ac-42f9-ab18-426d3862ab40",
+  "version": "2.0",
+  "name": "TestSuit_129880",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [{
+    "id": "743add73-1849-4adf-b5c3-b5891bf6f251",
+    "name": "UserStoryTest3",
+    "commands": [{
+      "id": "e1a2c28e-f432-49ac-8855-bcf5b086da9f",
+      "comment": "abrir site",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "181d3253-9631-4a66-b51a-3acdd7c8703e",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1184x852",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "20841c47-09bf-4c57-ab3b-95d3659b9710",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.fc-cta-consent > .fc-button-label",
+      "targets": [
+        ["css=.fc-cta-consent > .fc-button-label", "css:finder"],
+        ["xpath=//button/p", "xpath:position"],
+        ["xpath=//p[contains(.,'Consent')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "58abfc99-24c0-4c26-a453-388b05a914a2",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.fc-cta-consent > .fc-button-label",
+      "targets": [
+        ["css=.fc-cta-consent > .fc-button-label", "css:finder"],
+        ["xpath=//button/p", "xpath:position"],
+        ["xpath=//p[contains(.,'Consent')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "3510803c-356a-43e4-9e79-24007acf8ea5",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.fc-cta-do-not-consent > .fc-button-label",
+      "targets": [
+        ["css=.fc-cta-do-not-consent > .fc-button-label", "css:finder"],
+        ["xpath=//button[2]/p", "xpath:position"],
+        ["xpath=//p[contains(.,'Do not consent')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "712b0d32-e223-43b7-aede-ae9daca59fa6",
+      "comment": "rejeitar coockies",
+      "command": "click",
+      "target": "css=.fc-cta-do-not-consent > .fc-button-label",
+      "targets": [
+        ["css=.fc-cta-do-not-consent > .fc-button-label", "css:finder"],
+        ["xpath=//button[2]/p", "xpath:position"],
+        ["xpath=//p[contains(.,'Do not consent')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "67b0e2ef-3c95-49a1-83af-2a4f3cf7620a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "56c48a35-b451-42a9-a9e5-8efa677fe21d",
+      "comment": "",
+      "command": "type",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "129880"
+    }, {
+      "id": "d5ddc8ee-75f4-4dc7-b7d5-26eb7252f72c",
+      "comment": "comecar match com bot",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "26aa52af-976c-4475-9224-127c76852d98",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "0638c93e-7abc-4cb6-9a44-523ce2b508f7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cell-6-4 .circle",
+      "targets": [
+        ["css=.cell-6-4 .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "44d488ce-29ce-4f9e-be33-609e731e64d2",
+      "comment": "",
+      "command": "click",
+      "target": "css=.ng-star-inserted:nth-child(9) > .null:nth-child(3) > .intersection",
+      "targets": [
+        ["css=.ng-star-inserted:nth-child(9) > .null:nth-child(3) > .intersection", "css:finder"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "00386f94-8112-4d45-993d-2f8b37e97358",
+    "name": "UserStoryTest7",
+    "commands": [{
+      "id": "ace3ae35-99da-4f4b-99fb-e55c59ee8b06",
+      "comment": "abrir site",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5b6fb55c-475e-4ae3-a361-caf10970d549",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1184x852",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9bad8fd4-e2ac-471f-b7cb-6407d12b12e4",
+      "comment": "rejeitar cooies",
+      "command": "click",
+      "target": "css=.fc-cta-do-not-consent > .fc-button-label",
+      "targets": [
+        ["css=.fc-cta-do-not-consent > .fc-button-label", "css:finder"],
+        ["xpath=//button[2]/p", "xpath:position"],
+        ["xpath=//p[contains(.,'Do not consent')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "3b133df2-ed56-4dfe-94ad-bf4a43f46fc2",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e4719542-7087-4de2-883d-f8ec37d9a5dd",
+      "comment": "",
+      "command": "type",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "129880"
+    }, {
+      "id": "22e52330-ea14-40d1-90d8-9b817ccb18a8",
+      "comment": "",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "16e1275b-f3f4-45fa-876a-7a1fc740d0cc",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ed092ad4-877c-47e2-a000-b6156d66590e",
+      "comment": "forfeit",
+      "command": "click",
+      "target": "css=.btn",
+      "targets": [
+        ["css=.btn", "css:finder"],
+        ["xpath=//span/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Resign')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "6b3648fa-37bf-4425-93a8-c34c87d4e802",
+      "comment": "confirmar",
+      "command": "click",
+      "target": "css=.btn-danger",
+      "targets": [
+        ["css=.btn-danger", "css:finder"],
+        ["xpath=(//button[@type='button'])[4]", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp1']/div/div/app-confirm-leave-dialog/app-dialog-layout/div/footer/button[2]", "xpath:idRelative"],
+        ["xpath=//footer/button[2]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "32a2f750-6035-47e7-8254-eff2377fbc30",
+    "name": "UserStoryTest10",
+    "commands": [{
+      "id": "d59b75ca-cb43-40d2-b083-95bb385d2e79",
+      "comment": "",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "cbf490c7-3872-416f-b70e-127a3907d343",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1184x852",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "93395dc4-2cda-4236-861a-c2703fd5b967",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "60c74c10-b151-4531-b8d0-2a5d8a2e347c",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "59f307ca-0e4e-447d-a13d-99c8cade9467",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a8324998-279b-46af-a4bc-403c50212286",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c1173802-5133-42f1-a381-e91a3a7a0b43",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7795bdc4-9919-4c5e-8b4d-ff74441fb87b",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "86f6922e-a464-4bee-a040-84e340d93fcc",
+      "comment": "rejeitar cookies",
+      "command": "click",
+      "target": "css=.fc-cta-do-not-consent > .fc-button-label",
+      "targets": [
+        ["css=.fc-cta-do-not-consent > .fc-button-label", "css:finder"],
+        ["xpath=//button[2]/p", "xpath:position"],
+        ["xpath=//p[contains(.,'Do not consent')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "107745df-bebd-4834-8ec8-180999caca62",
+      "comment": "criar torneio",
+      "command": "click",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "01883852-c45d-42fa-abd2-e9cabb761eaf",
+    "name": "UserStoryTest13",
+    "commands": [{
+      "id": "01798bb1-a212-4b0b-9c70-66b9288a5a7f",
+      "comment": "",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ffcaeeae-cb36-4278-b009-27a64d61da4f",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1184x852",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "38d4b0f5-d4d6-40b2-9b1a-caf9597303e0",
+      "comment": "rejeitar cookies",
+      "command": "click",
+      "target": "css=.fc-cta-do-not-consent > .fc-button-label",
+      "targets": [
+        ["css=.fc-cta-do-not-consent > .fc-button-label", "css:finder"],
+        ["xpath=//button[2]/p", "xpath:position"],
+        ["xpath=//p[contains(.,'Do not consent')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "c447f238-5c8c-4e17-aa0d-fa53f0b4d7f6",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "820f4bdc-3fdc-4a4e-94e4-06af6643898d",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bd021e74-a87e-46b1-9aee-e944f18d0355",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f4211053-8074-4aa6-846f-a1200f9ae782",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b240e4be-8c06-44b7-a857-dfa683a0709f",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "70800f8c-a2e9-4b85-8404-544ccfe856f0",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "79fc4ad3-6345-47a9-a36e-3f59119a4db8",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5b19f423-9cb8-4585-8f6d-0b9bd95529dd",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ffae570e-856d-4650-b451-7191f4288edd",
+      "comment": "encontrar regras",
+      "command": "runScript",
+      "target": "window.scrollTo(0,0)",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e34235f1-eb9c-4bf0-84bc-32ded84a0628",
+      "comment": "sublinhar regras navios",
+      "command": "click",
+      "target": "css=.cms-content > p:nth-child(3)",
+      "targets": [
+        ["css=.cms-content > p:nth-child(3)", "css:finder"],
+        ["xpath=//p[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ce8f9482-b8e0-4f55-adb3-7415c1416dd2",
+      "comment": "regra normal missil",
+      "command": "click",
+      "target": "css=p:nth-child(7)",
+      "targets": [
+        ["css=p:nth-child(7)", "css:finder"],
+        ["xpath=//p[4]", "xpath:position"],
+        ["xpath=//p[contains(.,'Simple missile: 1 square of damage, as many shots as you like.\nBig missile: a cross of 5 squares. You start the game with 2.\nMissile rain: up to 7 shots that fall on random squares of the grid.\nNuclear missile: a wide area of 13 squares.')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "942f9e0c-c451-476a-b490-3b8243f83434",
+      "comment": "regra large missil",
+      "command": "click",
+      "target": "css=p:nth-child(7)",
+      "targets": [
+        ["css=p:nth-child(7)", "css:finder"],
+        ["xpath=//p[4]", "xpath:position"],
+        ["xpath=//p[contains(.,'Simple missile: 1 square of damage, as many shots as you like.\nBig missile: a cross of 5 squares. You start the game with 2.\nMissile rain: up to 7 shots that fall on random squares of the grid.\nNuclear missile: a wide area of 13 squares.')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "7a2b7ae8-aeee-4def-be22-f1c78e2bb1d3",
+      "comment": "regra rain missil",
+      "command": "click",
+      "target": "css=p:nth-child(7)",
+      "targets": [
+        ["css=p:nth-child(7)", "css:finder"],
+        ["xpath=//p[4]", "xpath:position"],
+        ["xpath=//p[contains(.,'Simple missile: 1 square of damage, as many shots as you like.\nBig missile: a cross of 5 squares. You start the game with 2.\nMissile rain: up to 7 shots that fall on random squares of the grid.\nNuclear missile: a wide area of 13 squares.')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "b09a6fb7-38e1-4467-98b2-cd83c4dde3f4",
+      "comment": "regra nuclear missil",
+      "command": "click",
+      "target": "css=strong:nth-child(7)",
+      "targets": [
+        ["css=strong:nth-child(7)", "css:finder"],
+        ["xpath=//strong[4]", "xpath:position"],
+        ["xpath=//strong[contains(.,'Nuclear missile')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "d9534893-2cd8-4d07-b3b5-3b1648c80a8b",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://papergames.io/", "https://papergames.io/en/battleship"],
+  "plugins": []
+}
