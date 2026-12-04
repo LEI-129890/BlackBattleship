@@ -40,3 +40,6 @@ build/
 ### Relatórios gerados localmente ###
 allure-results/
 .idea/workspace.xml
+
+### Allure (instalacao local do allure-maven) ###
+.allure/
