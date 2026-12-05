@@ -4,6 +4,7 @@ Projeto da **ficha laboratorial nº 5** de Engenharia de Software (ISCTE-IUL, 20
 testes de caixa-preta / aceitação da aplicação web [Battleship do papergames.io](https://papergames.io/en/battleship)
 com Selenium WebDriver, Selenide e Allure Report, seguindo o padrão Page Object Model.
 
+Link do video:https://youtu.be/cJH4DNfD9ag
 ## Grupo
 
 | Número | Nome | GitHub |
