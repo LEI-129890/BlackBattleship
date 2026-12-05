@@ -1,0 +1,14 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Run All" type="JUnit" factoryName="JUnit">
+    <module name="BlackBattleship" />
+    <option name="PACKAGE_NAME" value="iscteiul.ista.blackbattleship.battleshipsuite.tests" />
+    <option name="MAIN_CLASS_NAME" value="" />
+    <option name="METHOD_NAME" value="" />
+    <option name="TEST_OBJECT" value="package" />
+    <option name="PARAMETERS" value="" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+      <option name="RunConfigurationTask" enabled="true" run_configuration_name="Selenide 129880" run_configuration_type="JUnit" />
+    </method>
+  </configuration>
+</component>
